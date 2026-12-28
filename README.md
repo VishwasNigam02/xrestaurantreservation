@@ -2,6 +2,8 @@
 
 A React app for finding restaurants by state and city across the USA, and reserving a table for free.
 
+**Live demo:** https://xrestaurantreservation-chi.vercel.app
+
 ## Features
 
 - **Search:** choose a state, then one of its cities, to see the restaurants there. Results have their own address, so they can be refreshed or shared.
