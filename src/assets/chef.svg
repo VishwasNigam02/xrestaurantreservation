@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 370">
+  <circle cx="200" cy="196" r="192" fill="none" stroke="#f28301" stroke-width="3" stroke-dasharray="260 90" />
+  <circle cx="200" cy="200" r="180" fill="#f28301" />
+  <clipPath id="circle"><circle cx="200" cy="200" r="180" /></clipPath>
+  <g clip-path="url(#circle)">
+    <path d="M122 190q0-90 78-90t78 90v60q0 40-30 50h-96q-30-10-30-50z" fill="#3b2a25" />
+    <path d="M178 262h44v50h-44z" fill="#eebb92" />
+    <path d="M80 390q0-86 98-90l22 26 22-26q98 4 98 90z" fill="#c8202b" />
+    <path d="M160 302l14-2 8 90h-20zM240 302l-14-2-8 90h20z" fill="white" />
+    <path d="M142 196q0-56 58-56t58 56q0 86-58 86t-58-86z" fill="#fbd0aa" />
+    <path d="M142 200q0-66 58-66t58 66q-20-34-58-34t-58 34z" fill="#3b2a25" />
+    <circle cx="176" cy="208" r="6" fill="#3b2a25" />
+    <circle cx="224" cy="208" r="6" fill="#3b2a25" />
+    <circle cx="164" cy="232" r="11" fill="#f5a58a" />
+    <circle cx="236" cy="232" r="11" fill="#f5a58a" />
+    <path d="M182 244q18 18 36 0" fill="none" stroke="#c8202b" stroke-width="5" stroke-linecap="round" />
+    <path d="M140 146V98q-34-8-26-40t46-28q14-24 42-22t38 24q40-6 46 26t-26 40v48q-60-18-120 0z" fill="#f7ecdc" />
+    <path d="M168 128V96M200 124V90M232 128V96" stroke="#dccbb0" stroke-width="4" stroke-linecap="round" />
+    <g transform="rotate(-18 82 220)">
+      <path d="M77 200h10v150H77z" fill="#4b4b4b" />
+      <rect x="58" y="126" width="48" height="78" rx="6" fill="#333333" />
+      <path d="M72 140v50M82 140v50M92 140v50" stroke="#f28301" stroke-width="4" />
+    </g>
+    <g transform="rotate(18 318 220)" fill="none" stroke="#4b4b4b" stroke-width="4">
+      <path d="M318 220v130" stroke-width="10" />
+      <path d="M318 222q-34-40-26-70t26-30 26 30-26 70zM318 222q-14-40-10-70t10-30 10 30-10 70z" />
+    </g>
+    <circle cx="96" cy="310" r="20" fill="#fbd0aa" />
+    <circle cx="304" cy="310" r="20" fill="#fbd0aa" />
+  </g>
+</svg>

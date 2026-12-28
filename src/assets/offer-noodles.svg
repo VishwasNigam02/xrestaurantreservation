@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" font-family="Poppins, Arial, sans-serif" text-anchor="middle">
+  <rect width="360" height="500" fill="#e4e4ee" />
+  <path d="M0 0h360v190q-180 110-360 0z" fill="#ffc52e" />
+  <text x="180" y="54" font-size="26" font-weight="700" fill="#2b2b2b">ARE YOU</text>
+  <text x="180" y="98" font-size="46" font-weight="800" fill="#2b2b2b">HUNGRY?</text>
+  <circle cx="180" cy="246" r="128" fill="#23272b" />
+  <circle cx="180" cy="246" r="106" fill="#e8b45c" />
+  <g fill="none" stroke="#f7d690" stroke-width="7" stroke-linecap="round">
+    <path d="M94 246q30-40 60 0t60 0 50 0M104 280q30-36 60 0t60 0 30-6M112 206q26-30 56 0t60 0M130 318q26-26 50 0t54-6M140 172q24-20 44 0t44 4" />
+  </g>
+  <g fill="#d9382b"><circle cx="222" cy="196" r="13" /><circle cx="140" cy="300" r="13" /><circle cx="246" cy="276" r="11" /><circle cx="196" cy="262" r="10" /></g>
+  <g fill="#4c9a3a"><path d="M196 324q20-24 36-10-12 22-36 10zM240 226q24-14 32 4-18 14-32-4zM168 214q20-20 34-4-12 18-34 4zM108 262q18-18 30-2-12 18-30 2z" /></g>
+  <ellipse cx="128" cy="206" rx="48" ry="40" fill="white" transform="rotate(-24 128 206)" />
+  <circle cx="132" cy="202" r="20" fill="#ffc52e" />
+  <text x="180" y="434" font-size="56" font-weight="800" fill="#1c1c2b">50% OFF</text>
+  <rect x="86" y="454" width="188" height="28" rx="14" fill="#ffc52e" />
+  <text x="180" y="474" font-size="15" font-weight="700" fill="#2b2b2b">ON NOODLE BOWLS</text>
+</svg>

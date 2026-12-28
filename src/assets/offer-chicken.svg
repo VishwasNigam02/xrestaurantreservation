@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" font-family="Poppins, Arial, sans-serif">
+  <rect width="360" height="500" fill="#262626" />
+  <path d="M0 0h360v14H0zM0 486h360v14H0z" fill="#f39c1f" />
+  <g transform="rotate(-8 40 120)" font-weight="800">
+    <text x="32" y="98" font-size="50" fill="white">SUPER</text>
+    <text x="32" y="150" font-size="50" fill="#f39c1f">DELICIOUS</text>
+    <text x="32" y="202" font-size="50" fill="white">FOOD</text>
+    <rect x="30" y="222" width="150" height="46" rx="4" fill="white" />
+    <text x="42" y="256" font-size="30" fill="#262626">50% OFF</text>
+  </g>
+  <circle cx="272" cy="346" r="128" fill="#101820" stroke="#3d5a6c" stroke-width="10" />
+  <path d="M196 290q30-56 90-44t70 60q-40 34-90 26t-70-42z" fill="#f7f4ec" />
+  <g fill="#d8d0bd"><circle cx="250" cy="280" r="4" /><circle cx="280" cy="296" r="4" /><circle cx="310" cy="280" r="4" /><circle cx="270" cy="262" r="4" /><circle cx="330" cy="306" r="4" /></g>
+  <path d="M194 380q-8-50 44-48t74 28q34 26 6 56t-70 18-54-54z" fill="#b5581c" />
+  <path d="M212 372q8-26 40-20t50 26" fill="none" stroke="#e29140" stroke-width="10" stroke-linecap="round" />
+  <path d="M322 402l28 24" stroke="#f2dfc4" stroke-width="12" stroke-linecap="round" />
+  <path d="M214 428q-26-6-20-28 22 2 20 28zM232 438q-8-22 12-30 12 18-12 30z" fill="#5aa845" />
+  <g font-weight="700" font-size="15" fill="#262626">
+    <rect x="28" y="366" width="118" height="32" rx="4" fill="#f39c1f" /><text x="42" y="388">ORDER NOW</text>
+    <rect x="28" y="410" width="118" height="32" rx="4" fill="white" /><text x="42" y="432">THIS WEEK</text>
+  </g>
+</svg>

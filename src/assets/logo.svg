@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190" font-family="Poppins, Verdana, sans-serif" text-anchor="middle" fill="#333333">
+  <circle cx="110" cy="62" r="58" />
+  <g fill="none" stroke="white" stroke-width="6" stroke-linecap="round">
+    <path d="M80 30v24M90 30v24M100 30v24" />
+    <path d="M80 54q0 12 10 12t10-12M90 66v30" />
+  </g>
+  <path d="M126 96V30q18 8 18 44h-11v22z" fill="white" />
+  <text x="110" y="154" font-size="38">Restaurant</text>
+  <text x="110" y="180" font-size="17">Food &amp; Drinks</text>
+</svg>
